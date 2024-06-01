@@ -3,7 +3,7 @@ Isacc-rb is **FREE** and **OPEN SOURCE** ruby gem for developing games running i
 Isaac-rb functions and methods are listed below.
 
 ### Canvas::new(width, height)
-Returns an instance of the canvas class - a canvas of size <width> x <height>, filled with spaces.
+Returns an instance of the canvas class - a canvas of size \<width> x \<height>, filled with spaces.
 ### Canvas.inspect()
 Returns a copy of the canvas as a two-dimensional array of characters.
 ### Canvas.display()
