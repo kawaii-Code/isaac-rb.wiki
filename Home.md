@@ -1,4 +1,4 @@
-Isacc-rb is **FREE** and **OPEN SOURCE** ruby gem for developing games running in terminal.
+Isacc-rb is **FREE** and **OPEN SOURCE** ruby gem for drawing in terminal.
 
 Isaac-rb functions and methods are listed below.
 
@@ -40,9 +40,3 @@ Changes the color of the canvas cell to the color specified as a tuple of three 
 For example, to make cell (2, 3) red, you can do the following:
 
 `canvas.colors[3][2] = [240, 0, 0]`
-### key(char)
-Returns true if the char key is currently pressed and false otherwise.
-
-For example, to check is key down has pressed you can do the following:
-
-`key(:keydown)`
