@@ -28,15 +28,20 @@ Separately, the newline character needs to be handled: it is not displayed, inst
 If the transparent_spaces argument is true, then spaces do not change the value of the cell where they should be written, but simply skip it.
 ### Canvas.symbols[y][x] = symbol
 Writes the symbol to cell (x, y). When attempting to write a multi-character string or newline, it throws an _IncorrectSymbol_ error.
-### Canvas.colors[y][x] = color:string
-Changes the color of the canvas cell to the color specified as a string of hexadecimal digits.
+
+### Canvas.colors[y][x] = Color.new(red, green, blue)
+Changes the color of the canvas cell to the color specified by three numbers.
 
 For example, to make cell (2, 3) red, you can do the following:
 
-`canvas.colors[3][2] = "#ff0000"`
-### Canvas.colors[y][x] = color:tuple
-Changes the color of the canvas cell to the color specified as a tuple of three numbers.
-
-For example, to make cell (2, 3) red, you can do the following:
-
-`canvas.colors[3][2] = [240, 0, 0]`
+```ruby
+canvas.colors[3][2] = Color.new(240, 0, 0)
+```
+Also you can use our own constants:
+```ruby
+Isaac::Color::BLACK  # equal to Color.new(0, 0, 0)
+Isaac::Color::WHITE  # equal to Color.new(255, 255, 255)
+Isaac::Color::RED    # equal to Color.new(255, 0, 0)
+Isaac::Color::GREEN  # equal to Color.new(0, 255, 0)
+Isaac::Color::BLUE   # equal to Color.new(0, 0, 255)
+```
