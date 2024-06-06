@@ -6,10 +6,6 @@ Isaac-rb functions and methods are listed below.
 Returns an instance of the canvas class - a canvas of size \<width> x \<height>, filled with spaces.
 ### Canvas.display()
 Updates the terminal screen and displays the canvas.
-### Canvas.draw_circle(x, y, d, symbol=, color=)
-Draws a "pixelated" circle on the canvas with center at point (x, y) and diameter d. The circle cells are filled with the symbol of color color.
-### Canvas.fill_circle(x, y, d, symbol=, color=)
-Draws a circle as in the draw_circle method, and additionally fills it with the symbol of color color.
 ### Canvas.draw_rect(x, y, width, height, symbol=, color=)
 Draws a <width> x <height> rectangle on the canvas with the top-left corner at point (x, y). The rectangle cells are filled with the symbol of color color.
 ### Canvas.fill_rect(x, y, width, height, symbol=, color=)
