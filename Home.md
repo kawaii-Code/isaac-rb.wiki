@@ -24,10 +24,10 @@ Displays the string on the canvas character by character from left to right, sta
 Separately, the newline character needs to be handled: it is not displayed, instead the subsequent characters will be displayed starting from the cell (x, y + 1).
 
 If the transparent_spaces argument is true, then spaces do not change the value of the cell where they should be written, but simply skip it.
-### Canvas.pixels[y][x] = symbol
+### Canvas.pixels[x, y] = symbol
 Writes the symbol to cell (x, y). When attempting to write a multi-character string or newline, it throws an _IncorrectSymbol_ error.
 
-### Canvas.colors[y][x] = Color.new(red, green, blue)
+### Canvas.colors[x, y] = Color.new(red, green, blue)
 Changes the color of the canvas cell to the color specified by three numbers.
 
 For example, to make cell (2, 3) red, you can do the following:
