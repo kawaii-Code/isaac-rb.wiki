@@ -29,7 +29,7 @@ Changes the color of the canvas cell to the color specified by three numbers.
 For example, to make cell (2, 3) red, you can do the following:
 
 ```ruby
-canvas.colors[3][2] = Color.new(240, 0, 0)
+canvas.colors[3, 2] = Color.new(240, 0, 0)
 ```
 Also you can use our own constants:
 ```ruby
